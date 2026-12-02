@@ -8,7 +8,7 @@ UndoVault is a Manifest V3 browser productivity extension built by **Aayush Pate
 
 ## Editions & Capacity
 
-| Feature / Aspect | UndoVault Free | UndoVault Pro |
+| Feature / Aspect | UndoVault Free | UndoVault Pro (Coming Soon!) |
 | :--- | :--- | :--- |
 | **Saved Tabs Capacity** | Up to **100 saved tabs** locally | Up to **150,000 saved tabs** locally |
 | **Storage Architecture** | Local-only IndexedDB & browser storage | Local-only IndexedDB & browser storage |

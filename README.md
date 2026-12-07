@@ -43,7 +43,7 @@ You can view or customize shortcuts anytime at `chrome://extensions/shortcuts` (
 * **`favicon`:** Resolves site icons locally via the browser's built-in favicon endpoint without external icon servers.
 * **`http://*/*` & `https://*/*`:** Allows `content.js` to capture and restore non-sensitive page state (such as scroll position, non-sensitive form values, and video timestamps) when closing and reopening tabs.
 
-For complete details, see the **Privacy Policy** and **Terms of Service** on the UndoVault support portal.
+For complete details, see the **Privacy Policy** and **Terms of Service** on the UndoVault support portal here: https://ayushpatel50an.github.io/UndoVault/
 
 ---
 

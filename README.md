@@ -48,6 +48,8 @@ For complete details, see the **Privacy Policy** and **Terms of Service** on the
 ---
 
 ## Support & Voluntary Tips
+Shoot me an email for any queries on concern(s) here: 
+support.ash.developer@gmail.com
 
 If UndoVault Free helps your daily workflow, you can support ongoing development voluntarily on Ko-fi:
 

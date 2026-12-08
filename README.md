@@ -8,9 +8,15 @@ UndoVault is a Manifest V3 browser productivity extension built by **Aayush Pate
 
 ## Install
 
-[![Get it for Microsoft Edge](https://img.shields.io/badge/Microsoft%20Edge-Add--ons%20Store-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco)
-![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Under%20Review-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
-[![Support Portal](https://img.shields.io/badge/Support%20%26%20Privacy-Portal-6366F1?style=for-the-badge)](https://ayushpatel50an.github.io/UndoVault/)
+<p align="left">
+  <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20Microsoft%20Edge-Install%20Add--on-0078D7?style=for-the-badge" alt="Install for Microsoft Edge" />
+  </a>
+     
+  <a href="https://ayushpatel50an.github.io/UndoVault/">
+    <img src="https://img.shields.io/badge/Support%20%26%20Privacy-Portal-6366F1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Support & Privacy Portal" />
+  </a>
+</p>
 
 ---
 
@@ -70,3 +76,4 @@ If UndoVault Free helps your daily workflow, you can voluntarily support ongoing
 ## License & Ownership
 
 Copyright © 2026 Aayush Patel. All rights reserved. Keep private source/build files in a private workspace or private repository rather than exposing internal extension source files publicly.
+```[cite: 5]

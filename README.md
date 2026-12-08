@@ -9,7 +9,7 @@ UndoVault is a Manifest V3 browser productivity extension built by **Aayush Pate
 ## Install
 
 <p align="left">
-  <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" title="Install UndoVault Free from the Microsoft Edge Add-ons Store"><img src="edge.png" alt="Get it from Microsoft Edge Store" height="56" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://ayushpatel50an.github.io/UndoVault/" title="Open the UndoVault Support, Privacy Policy & Terms Portal"><img src="support.png" alt="Support & Privacy Portal" height="56" /></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" title="Install UndoVault Free from the Microsoft Edge Add-ons Store"><img src="edge.png" alt="Get it from Microsoft Edge Store" height="56" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
 </p>
 
 ---
@@ -51,7 +51,7 @@ You can view or customize shortcuts anytime at `edge://extensions/shortcuts` (Ed
 * **`favicon`:** Resolves site icons locally via the browser's built-in favicon endpoint without external icon servers.
 * **`http://*/*` & `https://*/*`:** Allows `content.js` to capture and restore non-sensitive page state (such as scroll position, non-sensitive form values, and video timestamps) when closing and reopening tabs.
 
-For complete details, see the **Privacy Policy** and **Terms of Service** on the UndoVault support portal: [https://ayushpatel50an.github.io/UndoVault/](https://ayushpatel50an.github.io/UndoVault/)
+For complete details, see the **Privacy Policy** and **Terms of Service** on the UndoVault support portal: <a <p>href="https://ayushpatel50an.github.io/UndoVault/" title="Open the UndoVault Support, Privacy Policy & Terms Portal"><img src="support.png" alt="Support & Privacy Portal" height="56" /></a></p>
 
 ---
 

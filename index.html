@@ -21,6 +21,7 @@
       --ok: #34d399;
       --radius: 16px;
       --max-w: 980px;
+      --header-offset: 96px;
     }
 
     * {
@@ -31,6 +32,12 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: var(--header-offset);
+    }
+
+    main[id],
+    .section-card[id] {
+      scroll-margin-top: var(--header-offset);
     }
 
     body {
@@ -216,6 +223,27 @@
       align-items: center;
     }
 
+    .btn-edge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #ffffff;
+      background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+      border: 1px solid rgba(147, 197, 253, 0.55);
+      box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
+      transition: filter 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-edge:hover {
+      text-decoration: none;
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
     .btn-primary {
       display: inline-flex;
       align-items: center;
@@ -308,6 +336,13 @@
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
       margin-top: 14px;
     }
@@ -526,7 +561,8 @@
       .hero-actions {
         justify-content: center;
       }
-      .grid-2 {
+      .grid-2,
+      .grid-3 {
         grid-template-columns: 1fr;
       }
       table {
@@ -573,6 +609,7 @@
           Fully Private and Local closed tabs manager with smart search &amp; presets, favorites, attractive UI, customization and multi-select. Built for Chrome and Microsoft Edge with local IndexedDB and browser storage only.
         </p>
         <div class="hero-actions">
+          <a class="btn-edge" href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Install for Microsoft Edge</span></a>
           <a class="btn-primary" href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">Support on Ko-fi</a>
           <a class="btn-secondary" href="https://github.com/ayushpatel50an/UndoVault" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg><span>GitHub Repository</span></a>
           <a class="btn-secondary" href="#privacy">Read Privacy Policy</a>
@@ -590,7 +627,7 @@
         UndoVault Free stores up to 100 recently closed tabs locally on your device with no external telemetry, analytics, or cloud servers. Use the guide below for common setup questions, shortcuts, and voluntary support.
       </p>
 
-      <div class="grid-2">
+      <div class="grid-3">
         <div class="info-box">
           <div class="info-box-head">
             <img class="mini-badge" src="data:image/png;base64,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" alt="Shortcuts Icon" width="16" height="16" />
@@ -607,7 +644,17 @@
             <span>Voluntary Donations (Ko-fi)</span>
           </div>
           <p>
-            UndoVault Free is free to use with no required subscriptions. Optional custom tips can be sent via <a href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">https://ko-fi.com/aayushpatel50an</a>. Tips are voluntary and do not alter local-only privacy behavior.
+            UndoVault Free is free to use with no required subscriptions. Optional custom tips can be sent via <a href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">Ko-fi</a>. Tips are voluntary and do not alter local-only privacy behavior.
+          </p>
+        </div>
+
+        <div class="info-box">
+          <div class="info-box-head">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>Direct Email Support</span>
+          </div>
+          <p>
+            Have a question, bug report, or feature request? Reach out directly at <a href="mailto:support.ash.developer@gmail.com">support.ash.developer@gmail.com</a> or install the latest release from the <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons Store</a>.
           </p>
         </div>
       </div>
@@ -619,7 +666,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">How do I free up space or unlock higher limits when UndoVault Free reaches 100 saved tabs?</div>
-        <p>Delete individual rows, use multi-select to remove unwanted entries, or open the Clear History menu to clear by time preset or wipe history. You can also buy UndoVault Pro to unlock higher saved-tab limits (up to 150,000 tabs) and additional Pro features.</p>
+        <p>Delete individual rows, use multi-select to remove unwanted entries, or open the Clear History menu to clear by time preset or wipe history. UndoVault Pro (coming soon) will also unlock higher saved-tab limits (up to 150,000 tabs) and additional power-user features.</p>
       </div>
       <div class="faq-item">
         <div class="faq-q">How are sensitive form fields handled during tab state capture?</div>
@@ -627,7 +674,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q">Can I increase the 100-tab limit in the Free edition?</div>
-        <p>The Free edition caps saved history at 100 tabs. To unlock higher limits (up to 150,000 saved tabs) along with Pro capabilities, you can buy UndoVault Pro.</p>
+        <p>The Free edition caps saved history at 100 tabs. UndoVault Pro (coming soon) will expand capacity up to 150,000 saved tabs along with additional Pro capabilities.</p>
       </div>
     </section>
 
@@ -827,6 +874,7 @@
       <a href="#support">Support</a>
       <a href="#privacy">Privacy Policy</a>
       <a href="#terms">Terms of Service</a>
+      <a href="mailto:support.ash.developer@gmail.com">Contact</a>
       <a href="https://github.com/ayushpatel50an/UndoVault" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px;"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg><span>GitHub Repository</span></a>
       <a href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">Ko-fi</a>
     </div>
@@ -834,28 +882,110 @@
 
   <script>
     (function () {
+      const header = document.querySelector('.site-header');
       const links = Array.from(document.querySelectorAll('.nav-link'));
       const sections = links
         .map((a) => document.querySelector(a.getAttribute('href')))
         .filter(Boolean);
 
-      function syncActiveLink() {
-        const hash = window.location.hash;
-        if (hash) {
-          links.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === hash));
-          return;
-        }
-        let currentId = 'support';
-        for (const sec of sections) {
-          const rect = sec.getBoundingClientRect();
-          if (rect.top <= 140) currentId = sec.id;
-        }
-        links.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === `#${currentId}`));
+      const EXTRA_GAP = 20;
+      let programmaticScrollLock = false;
+      let lockTimer = null;
+
+      function getHeaderOffset() {
+        const h = header ? Math.ceil(header.getBoundingClientRect().height) : 76;
+        return h + EXTRA_GAP;
       }
 
-      window.addEventListener('hashchange', syncActiveLink);
+      function updateHeaderOffsetVar() {
+        document.documentElement.style.setProperty('--header-offset', `${getHeaderOffset()}px`);
+      }
+
+      function setActiveById(id) {
+        links.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === `#${id}`));
+      }
+
+      function scrollToTarget(hash, smooth = true) {
+        if (!hash || hash === '#top') {
+          window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+          setActiveById('support');
+          return;
+        }
+        const target = document.querySelector(hash);
+        if (!target) return;
+
+        const offset = getHeaderOffset();
+        const targetTop = Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset);
+
+        programmaticScrollLock = true;
+        clearTimeout(lockTimer);
+        setActiveById(target.id);
+
+        window.scrollTo({
+          top: targetTop,
+          behavior: smooth ? 'smooth' : 'auto'
+        });
+
+        lockTimer = setTimeout(() => {
+          programmaticScrollLock = false;
+          syncActiveLink();
+        }, smooth ? 650 : 50);
+      }
+
+      function syncActiveLink() {
+        if (programmaticScrollLock) return;
+
+        const offset = getHeaderOffset();
+        const atBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 8);
+        if (atBottom && sections.length > 0) {
+          setActiveById(sections[sections.length - 1].id);
+          return;
+        }
+
+        let currentId = sections[0]?.id || 'support';
+        for (const sec of sections) {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= offset + 24) {
+            currentId = sec.id;
+          }
+        }
+        setActiveById(currentId);
+      }
+
+      // Intercept all in-page anchor links for exact offset alignment
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', (e) => {
+          const href = anchor.getAttribute('href');
+          if (!href || href === '#') return;
+          if (href === '#top' || document.querySelector(href)) {
+            e.preventDefault();
+            if (window.location.hash !== href) {
+              history.pushState(null, '', href);
+            }
+            scrollToTarget(href, true);
+          }
+        });
+      });
+
+      window.addEventListener('resize', updateHeaderOffsetVar, { passive: true });
+      if (header && typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(updateHeaderOffsetVar).observe(header);
+      }
+
+      window.addEventListener('hashchange', () => {
+        updateHeaderOffsetVar();
+        scrollToTarget(window.location.hash, true);
+      });
+
       window.addEventListener('scroll', syncActiveLink, { passive: true });
-      syncActiveLink();
+
+      updateHeaderOffsetVar();
+      if (window.location.hash && document.querySelector(window.location.hash)) {
+        // Re-align after initial layout paint when opening a direct #section link
+        requestAnimationFrame(() => scrollToTarget(window.location.hash, false));
+      } else {
+        syncActiveLink();
+      }
     })();
   </script>
 </body>

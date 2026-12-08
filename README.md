@@ -2,7 +2,15 @@
 
 **Fully Private and Local closed tabs manager with smart search & presets, favorites, attractive UI, customization and multi-select.**
 
-UndoVault is a Manifest V3 browser productivity extension built by **Aayush Patel** for **Google Chrome** and **Microsoft Edge**. All closed tab records, search indexing, smart presets, favorites, and customization settings are stored locally on your device with **zero tracking, zero analytics, and zero external tab-history network calls**.
+UndoVault is a Manifest V3 browser productivity extension built by **Aayush Patel** for **Microsoft Edge** and **Google Chrome**. All closed tab records, search indexing, smart presets, favorites, and customization settings are stored locally on your device with **zero tracking, zero analytics, and zero external tab-history network calls**.
+
+---
+
+## Install
+
+[![Get it for Microsoft Edge](https://img.shields.io/badge/Microsoft%20Edge-Add--ons%20Store-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco)
+![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Under%20Review-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+[![Support Portal](https://img.shields.io/badge/Support%20%26%20Privacy-Portal-6366F1?style=for-the-badge)](https://ayushpatel50an.github.io/UndoVault/)
 
 ---
 
@@ -32,7 +40,7 @@ UndoVault is a Manifest V3 browser productivity extension built by **Aayush Pate
 * **Open UndoVault Popup:** `Alt+Shift+T`
 * **Restore Last Closed Tab:** `Alt+Shift+Z`
 
-You can view or customize shortcuts anytime at `chrome://extensions/shortcuts` (Chrome) or `edge://extensions/shortcuts` (Edge).
+You can view or customize shortcuts anytime at `edge://extensions/shortcuts` (Edge) or `chrome://extensions/shortcuts` (Chrome).
 
 ---
 
@@ -43,15 +51,17 @@ You can view or customize shortcuts anytime at `chrome://extensions/shortcuts` (
 * **`favicon`:** Resolves site icons locally via the browser's built-in favicon endpoint without external icon servers.
 * **`http://*/*` & `https://*/*`:** Allows `content.js` to capture and restore non-sensitive page state (such as scroll position, non-sensitive form values, and video timestamps) when closing and reopening tabs.
 
-For complete details, see the **Privacy Policy** and **Terms of Service** on the UndoVault support portal here: https://ayushpatel50an.github.io/UndoVault/
+For complete details, see the **Privacy Policy** and **Terms of Service** on the UndoVault support portal: [https://ayushpatel50an.github.io/UndoVault/](https://ayushpatel50an.github.io/UndoVault/)
 
 ---
 
 ## Support & Voluntary Tips
-Shoot me an email for any queries on concern(s) here: 
-support.ash.developer@gmail.com
 
-If UndoVault Free helps your daily workflow, you can support ongoing development voluntarily on Ko-fi:
+Have questions, bug reports, or feedback? Reach out anytime via email:
+
+* **Email:** [support.ash.developer@gmail.com](mailto:support.ash.developer@gmail.com)
+
+If UndoVault Free helps your daily workflow, you can voluntarily support ongoing development on Ko-fi:
 
 * **Ko-fi:** [https://ko-fi.com/aayushpatel50an](https://ko-fi.com/aayushpatel50an)
 
@@ -59,4 +69,4 @@ If UndoVault Free helps your daily workflow, you can support ongoing development
 
 ## License & Ownership
 
-Copyright (c) 2026 Aayush Patel. All rights reserved. Keep private source/build files in a private workspace or private repository rather than exposing internal extension source files publicly.
+Copyright © 2026 Aayush Patel. All rights reserved. Keep private source/build files in a private workspace or private repository rather than exposing internal extension source files publicly.

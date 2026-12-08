@@ -9,7 +9,7 @@ UndoVault is a Manifest V3 browser productivity extension built by **Aayush Pate
 ## Install
 
 <p align="left">
-  <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" title="Install UndoVault Free from the Microsoft Edge Add-ons Store"><img src="./assets/badge-edge.svg" alt="Get it from Microsoft Edge Store" height="56" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://ayushpatel50an.github.io/UndoVault/" title="Open the UndoVault Support, Privacy Policy & Terms Portal"><img src="./assets/badge-portal.svg" alt="Support & Privacy Portal" height="56" /></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" title="Install UndoVault Free from the Microsoft Edge Add-ons Store"><img src="edge.png" alt="Get it from Microsoft Edge Store" height="56" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://ayushpatel50an.github.io/UndoVault/" title="Open the UndoVault Support, Privacy Policy & Terms Portal"><img src="support.png" alt="Support & Privacy Portal" height="56" /></a>
 </p>
 
 ---

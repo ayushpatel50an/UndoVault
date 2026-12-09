@@ -1,4 +1,4 @@
-# <img src="undovault32.png" alt="UndoVault-icon" height="20px"> UndoVault
+# <img src="undovault32.png" alt="UndoVault-icon" height="25px"> UndoVault
 
 **Fully Private and Local closed tabs manager with smart search & presets, favorites, attractive UI, customization and multi-select.**
 

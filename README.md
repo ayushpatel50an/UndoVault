@@ -1,4 +1,4 @@
-# UndoVault
+# <img src="undovault48.png" alt="Get it from Microsoft Edge Store" height="56" UndoVault
 
 **Fully Private and Local closed tabs manager with smart search & presets, favorites, attractive UI, customization and multi-select.**
 
@@ -61,7 +61,7 @@ Have questions, bug reports, or feedback? Reach out anytime via email:
 
 * **Email:** [support.ash.developer@gmail.com](mailto:support.ash.developer@gmail.com)
 
-If UndoVault Free helps your daily workflow, you can voluntarily support ongoing development on Ko-fi:
+If UndoVault helps your daily workflow, you can voluntarily support ongoing development on Ko-fi:
 
 * **Ko-fi:** [https://ko-fi.com/aayushpatel50an](https://ko-fi.com/aayushpatel50an)
 

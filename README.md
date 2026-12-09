@@ -1,4 +1,4 @@
-# <img src="undovault48.png" alt="Get it from Microsoft Edge Store" height="56"> UndoVault
+# <img src="undovault32.png" alt="UndoVault-icon"> UndoVault
 
 **Fully Private and Local closed tabs manager with smart search & presets, favorites, attractive UI, customization and multi-select.**
 

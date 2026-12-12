@@ -367,6 +367,122 @@
       transform: translateX(2px);
     }
 
+    .btn-chrome {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      height: 50px;
+      padding: 0 18px 0 8px;
+      border-radius: 999px;
+      color: #ffffff;
+      background: linear-gradient(135deg, #05843f 0%, #00b956 52%, #1fe074 100%);
+      border: 1.5px solid rgba(167, 243, 208, 0.62);
+      box-shadow: 0 8px 24px rgba(0, 185, 86, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+    }
+
+    .btn-chrome::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -85%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(
+        110deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.36) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-24deg);
+      transition: left 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .btn-chrome::after {
+      content: "";
+      position: absolute;
+      inset: 0 0 50% 0;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 100%);
+      pointer-events: none;
+    }
+
+    .btn-chrome:hover {
+      text-decoration: none;
+      filter: brightness(1.07);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 28px rgba(31, 224, 116, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    }
+
+    .btn-chrome:hover::before {
+      left: 135%;
+    }
+
+    .btn-chrome-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(7, 11, 20, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn-chrome-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      position: relative;
+      z-index: 1;
+      line-height: 1.1;
+    }
+
+    .btn-chrome-kicker {
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      color: #ecfdf5;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .btn-chrome-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    .btn-chrome-title sup {
+      font-size: 0.62rem;
+      font-weight: 700;
+      color: #bbf7d0;
+      margin-left: 3px;
+      vertical-align: super;
+      line-height: 0;
+    }
+
+    .btn-chrome-arrow {
+      margin-left: 4px;
+      color: #ecfdf5;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .btn-chrome:hover .btn-chrome-arrow {
+      transform: translateX(2px);
+    }
+
+
     .btn-primary {
       display: inline-flex;
       align-items: center;
@@ -782,6 +898,40 @@
             </span>
             <svg class="btn-edge-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
           </a>
+          <a class="btn-chrome" href="https://chromewebstore.google.com/detail/undovault-closed-tabs-rec/febgamjnppjdhbofhdlkbkmhkfagdomd" target="_blank" rel="noopener noreferrer" title="Get UndoVault from the Chrome Web Store">
+            <span class="btn-chrome-icon" aria-hidden="true">
+              <svg viewBox="0 0 256 256" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="heroChromeRed" x1="27.65" y1="18" x2="235.16" y2="128" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FF4E42"/>
+                    <stop offset="100%" stop-color="#EA4335"/>
+                  </linearGradient>
+                  <linearGradient id="heroChromeYellow" x1="235.16" y1="74" x2="121.18" y2="247.81" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFE066"/>
+                    <stop offset="100%" stop-color="#FBBC04"/>
+                  </linearGradient>
+                  <linearGradient id="heroChromeGreen" x1="121.18" y1="247.81" x2="27.65" y2="62.19" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#34C759"/>
+                    <stop offset="100%" stop-color="#1E9E45"/>
+                  </linearGradient>
+                  <linearGradient id="heroChromeBlue" x1="85" y1="85" x2="171" y2="171" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#4C8DF6"/>
+                    <stop offset="100%" stop-color="#1A73E8"/>
+                  </linearGradient>
+                </defs>
+                <path d="M27.65 62.19A120 120 0 0 1 235.16 74L128 74L128 128L81.23 155Z" fill="url(#heroChromeRed)"/>
+                <path d="M235.16 74A120 120 0 0 1 121.18 247.81L174.77 155L128 128L128 74Z" fill="url(#heroChromeYellow)"/>
+                <path d="M121.18 247.81A120 120 0 0 1 27.65 62.19L81.23 155L128 128L174.77 155Z" fill="url(#heroChromeGreen)"/>
+                <circle cx="128" cy="128" r="54" fill="#FFFFFF"/>
+                <circle cx="128" cy="128" r="43" fill="url(#heroChromeBlue)"/>
+              </svg>
+            </span>
+            <span class="btn-chrome-text">
+              <span class="btn-chrome-kicker">Get it from</span>
+              <span class="btn-chrome-title">Chrome Web<sup>Store</sup></span>
+            </span>
+            <svg class="btn-chrome-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+          </a>
           <a class="btn-secondary" href="https://github.com/ayushpatel50an/UndoVault" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg><span>GitHub Repository</span></a>
           <a class="btn-secondary" href="#privacy">Read Privacy Policy</a>
           <a class="btn-secondary" href="#permissions">Review &amp; Permissions</a>
@@ -825,7 +975,7 @@
             <span>Direct Email Support</span>
           </div>
           <p>
-            Have a question, bug report, or feature request? Reach out directly at <a href="mailto:support.ash.developer@gmail.com">support.ash.developer@gmail.com</a> or install the latest release from the <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons Store</a>.
+            Have a question, bug report, or feature request? Reach out directly at <a href="mailto:support.ash.developer@gmail.com">support.ash.developer@gmail.com</a> or install the latest release from the <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" target="_blank" rel="noopener noreferrer">Microsoft Edge Add-ons Store</a> or the <a href="https://chromewebstore.google.com/detail/undovault-closed-tabs-rec/febgamjnppjdhbofhdlkbkmhkfagdomd" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>.
           </p>
         </div>
       </div>

@@ -9,7 +9,8 @@ UndoVault is a Manifest V3 browser productivity extension built by **Aayush Pate
 ## Install
 
 <p align="left">
-  <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" title="Install UndoVault Free from the Microsoft Edge Add-ons Store"><img src="edge.png" alt="Get it from Microsoft Edge Store" height="56" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://microsoftedge.microsoft.com/addons/detail/lcegelfehainobpghhigljpapkhhjmco" title="Install UndoVault Free from the Microsoft Edge Add-ons Store"><img src="edge.png" alt="Get it from Microsoft Edge Store" height="56" /></a>    
+  <a href="https://chromewebstore.google.com/detail/undovault-closed-tabs-rec/febgamjnppjdhbofhdlkbkmhkfagdomd" title="Install UndoVault Free from the Chrome Web Store"><img src="chrome.png" alt="Get it from Chrome Web Store" height="56" /></a>
 </p>
 
 ---
@@ -27,18 +28,18 @@ UndoVault is a Manifest V3 browser productivity extension built by **Aayush Pate
 
 ## Key Capabilities
 
-* **Local-Only Vault:** Closed tab titles, URLs, timestamps, favorites, presets, and UI preferences stay inside your browser profile.
-* **Smart Search & Presets:** Quickly locate recently closed tabs and clear or filter history using convenient presets.
-* **Favorites & Multi-Select:** Pin important entries and perform batch actions across multiple selected tabs.
-* **Attractive UI & Customization:** Customize appearance and layout preferences directly inside the extension popup.
-* **Sensitive Field Safeguards:** During non-sensitive page-state capture for tab restoration, sensitive fields (such as passwords, hidden inputs, files, emails, phone numbers, OTPs, tokens, and card/banking fields) are excluded.
+- **Local-Only Vault:** Closed tab titles, URLs, timestamps, favorites, presets, and UI preferences stay inside your browser profile.
+- **Smart Search & Presets:** Quickly locate recently closed tabs and clear or filter history using convenient presets.
+- **Favorites & Multi-Select:** Pin important entries and perform batch actions across multiple selected tabs.
+- **Attractive UI & Customization:** Customize appearance and layout preferences directly inside the extension popup.
+- **Sensitive Field Safeguards:** During non-sensitive page-state capture for tab restoration, sensitive fields (such as passwords, hidden inputs, files, emails, phone numbers, OTPs, tokens, and card/banking fields) are excluded.
 
 ---
 
 ## Keyboard Shortcuts
 
-* **Open UndoVault Popup:** `Alt+Shift+T`
-* **Restore Last Closed Tab:** `Alt+Shift+Z`
+- **Open UndoVault Popup:** `Alt+Shift+T`
+- **Restore Last Closed Tab:** `Alt+Shift+Z`
 
 You can view or customize shortcuts anytime at `edge://extensions/shortcuts` (Edge) or `chrome://extensions/shortcuts` (Chrome).
 
@@ -46,10 +47,10 @@ You can view or customize shortcuts anytime at `edge://extensions/shortcuts` (Ed
 
 ## Permissions & Privacy Summary
 
-* **`tabs`:** Detects tab closures, records closed tab metadata locally, and reopens tabs on demand.
-* **`storage`:** Persists saved tabs, history state, and user settings locally in the browser.
-* **`favicon`:** Resolves site icons locally via the browser's built-in favicon endpoint without external icon servers.
-* **`http://*/*` & `https://*/*`:** Allows `content.js` to capture and restore non-sensitive page state (such as scroll position, non-sensitive form values, and video timestamps) when closing and reopening tabs.
+- **`tabs`:** Detects tab closures, records closed tab metadata locally, and reopens tabs on demand.
+- **`storage`:** Persists saved tabs, history state, and user settings locally in the browser.
+- **`favicon`:** Resolves site icons locally via the browser's built-in favicon endpoint without external icon servers.
+- **`http://*/*` & `https://*/*`:** Allows `content.js` to capture and restore non-sensitive page state (such as scroll position, non-sensitive form values, and video timestamps) when closing and reopening tabs.
 
 For complete details, see the **Privacy Policy** and **Terms of Service** on the UndoVault support portal: <p> <a href="https://ayushpatel50an.github.io/UndoVault/" title="Open the UndoVault Support, Privacy Policy & Terms Portal"><img src="support.png" alt="Support & Privacy Portal" height="56" /></a></p>
 
@@ -59,14 +60,14 @@ For complete details, see the **Privacy Policy** and **Terms of Service** on the
 
 Have questions, bug reports, or feedback? Reach out anytime via email:
 
-* **Email:** [support.ash.developer@gmail.com](mailto:support.ash.developer@gmail.com)
+- **Email:** [support.ash.developer@gmail.com](mailto:support.ash.developer@gmail.com)
 
 If UndoVault helps your daily workflow, you can voluntarily support ongoing development on Ko-fi:
 
-* **Ko-fi:** [https://ko-fi.com/aayushpatel50an](https://ko-fi.com/aayushpatel50an)
+- **Ko-fi:** [https://ko-fi.com/aayushpatel50an](https://ko-fi.com/aayushpatel50an)
 
 ---
 
 ## License & Ownership
 
-Copyright &copy; 2026 Aayush Patel. All rights reserved. Keep private source/build files in a private workspace or private repository rather than exposing internal extension source files publicly.
+Copyright © 2026 Aayush Patel. All rights reserved. Keep private source/build files in a private workspace or private repository rather than exposing internal extension source files publicly.

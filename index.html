@@ -177,6 +177,29 @@
       left: 135%;
     }
 
+    .nav-bmc {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 9px;
+      overflow: hidden;
+      transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .nav-bmc img {
+      height: 36px;
+      width: auto;
+      display: block;
+      border-radius: 9px;
+    }
+
+    .nav-bmc:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+      box-shadow: 0 4px 16px rgba(95, 127, 255, 0.35);
+    }
+
+
     main {
       max-width: var(--max-w);
       margin: 0 auto;
@@ -828,7 +851,7 @@
         <a class="nav-link" href="#permissions">Permissions &amp; Review</a>
         <a class="nav-link" href="#pro">Pro Edition</a>
         <a class="btn-secondary" href="https://github.com/ayushpatel50an" target="_blank" rel="noopener noreferrer" style="padding: 7px 13px; border-radius: 999px; font-size: 0.88rem;"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 2.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg><span>ayushpatel50an</span></a>
-        <a class="nav-cta" href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">Donate on Ko-fi</a>
+        <a class="nav-bmc" href="https://www.buymeacoffee.com/ayushpatel6" target="_blank" rel="noopener noreferrer" title="Buy Me a Coffee"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me a Coffee" /></a>
       </nav>
     </div>
   </header>
@@ -962,10 +985,13 @@
         <div class="info-box">
           <div class="info-box-head">
             <img class="mini-badge" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACx0lEQVR4nE2TbWiVZRjHf89zHtJxdJoptsAVW2v5odGkmrPX9cUsiCgIQqmWFH2pPigxScj6MqKICgqKyDIpX1gkBbG1SWtHqE4cw5mz1tSNlWs1O7aXztk55/n14Rnq9e3if18/7ut//28A7LV1GDOP822hjlfiuiV7vXLjsOxQDii7lfbjsnpHDFsLNH6YCUu2AuDrtoxjvr9ae1+e8bWnjwpXCwjXCRuEG4V673nhsNu7J6x77nu5L5dfoy3s4Vy2k3OqJReqs+PEAgAhLeD927q8pErR5j65/Yts+C6fNg9EnwlElRhiIOZfAJ5cHQGzAKy9fBkAY1PwJ0Rrysdk4O3m8ATZ1GQlHwDkBiEE5k//wNfPLOW9iZ3YFVEF/JobTgCnIAImxqYCOJkKzzPGf2kTP2IAiCzS1jYN7ILWMnM5aKqeBKCqCkpAaXE1MEsY8w8zUUAZqIQJ4JeZWaIHYfBhqL8Kdt0FbbWjAFxmslS8qBqQEGYwiEgBcXIRltY00LK+nRue72Hk2Cf0rXqIPSPrACjEibtBejkQEEKRFXFEAJSDBFBJrSLiWoiPk9n7AdmzRaxtBGC+nHiwaPkKYDEhLOOKYEkyOJcApud+5sh3X5IbqnAmXEtxLkNYHALgr2moBYJ0GkgDbLSRTlWHT+uZ8eShoUbSm2TlZqFJ1bG89h1d0B84KNwpN/OisEG/SoTPuy+m5ZGOQ9770pEL/TsL2scqwTZp2CkdUX8Zrolb6b1wcF+P5n67CBqb0t3f6OS8zqm8Oi/cEfPEaJmRTWbv5iOhvvQYo5fG1b9n9dR5HY21qP6osk/h+hJ1PZI1i2Vbfr/VfBMHhJuEt3x2a8GDZ/WkOqBu/0MbumK55X1hndQcksPm27UlSeC4raPNZrYwVFiZ2h+T6pfbZuRNZb/yVEXWd0vzGzGPDhb4ycwWk+/8PyE55IENUPthAAAAAElFTkSuQmCC" alt="Support Icon" width="16" height="16" />
-            <span>Voluntary Donations (Ko-fi)</span>
+            <span>Voluntary Donations (Buy Me a Coffee)</span>
           </div>
           <p>
-            UndoVault Free is free to use with no required subscriptions. Optional custom tips can be sent via <a href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">Ko-fi</a>. Tips are voluntary and do not alter local-only privacy behavior.
+            UndoVault Free is free to use with no required subscriptions. Optional custom tips can be sent via <a href="https://www.buymeacoffee.com/ayushpatel6" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>. Tips are voluntary and do not alter local-only privacy behavior.
+          </p>
+          <p style="margin-top: 12px; margin-bottom: 0;">
+            <a href="https://www.buymeacoffee.com/ayushpatel6" target="_blank" rel="noopener noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;max-width: 100%;border-radius: 12px;display: block;" /></a>
           </p>
         </div>
 
@@ -1024,7 +1050,7 @@
 
       <h3>3. External Links &amp; Donations</h3>
       <p>
-        The extension contains external links to support or upgrade pages (such as <a href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">Ko-fi</a>). Navigating to an external website occurs only when you click a link, and any transaction or information submitted on that third-party site is governed by that site's own privacy policy.
+        The extension contains external links to support or upgrade pages (such as <a href="https://buymeacoffee.com/ayushpatel6" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>). Navigating to an external website occurs only when you click a link, and any transaction or information submitted on that third-party site is governed by that site's own privacy policy.
       </p>
 
       <h3>4. Data Control &amp; Deletion</h3>
@@ -1197,7 +1223,7 @@
       <a href="#terms">Terms of Service</a>
       <a href="mailto:support.ash.developer@gmail.com">Contact</a>
       <a href="https://github.com/ayushpatel50an/UndoVault" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px;"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg><span>GitHub Repository</span></a>
-      <a href="https://ko-fi.com/aayushpatel50an" target="_blank" rel="noopener noreferrer">Ko-fi</a>
+      <a href="https://buymeacoffee.com/ayushpatel6" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
     </div>
   </footer>
 
@@ -1309,5 +1335,6 @@
       }
     })();
   </script>
+  <script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="ayushpatel6" data-description="Support me on Buy me a coffee!" data-message="Help your buddy ;)" data-color="#5F7FFF" data-position="Right" data-x_margin="18" data-y_margin="18"></script>
 </body>
 </html>
